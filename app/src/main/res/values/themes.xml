@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Diego_Hernandez_Taller1_ProgramacionII" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+
+    <style name="Theme.Diego_Hernandez_Taller1_ProgramacionII" parent="Base.Theme.Diego_Hernandez_Taller1_ProgramacionII" />
+</resources>
